@@ -1,26 +1,115 @@
-# 💫 About Me:
-- 🔭 I’m currently working on **federated learning for healthcare AI** (XGBoost + FedAvg for privacy-preserving heart disease prediction) and **RAG-based LLM apps** like BlissBot, a mental-health education chatbot built on a curated NIMH Q&A corpus.<br><br>
-- 👯 I’m looking to collaborate on **healthcare AI, federated learning, LLM/RAG projects, and applied research** that takes ML from paper to production. I'm also open to co-authoring with other researchers.<br><br>
-- 🤝 I’m looking for help with **deploying ML models to production** (MLOps, monitoring, scaling APIs), and with breaking into **Data Analyst / Data Scientist / ML Engineer** roles in tech and consultancy.<br><br>
-- 🌱 I’m currently learning **advanced LLM engineering** (RAG optimization, prompt engineering, evaluation), **AWS cloud deployment**, and **production-grade ML pipelines**.<br><br>
-- 💬 Ask me about **federated learning, XGBoost/LightGBM, Whisper + Flan-T5 pipelines, real-time video style transfer, predictive analytics** (healthcare, NIFTY forecasting, air quality), and my **IEEE publications**.<br><br>
-- ⚡ Fun fact: I published **4 IEEE/conference papers** while still finishing my B.Tech at VIT Pune. They cover everything from robot-assisted surgery video to mental-health chatbots.
+<div align="center">
 
+<table width="100%">
+<tr>
+<td width="64%" valign="middle">
+<p><sub>RECRUITER SIGNAL BRIEF · subodh-sys</sub></p>
+<h1>Subodh Deogade</h1>
+<h2>Frontend or full-stack engineer</h2>
+<p>Data Science | AI/ML Engineer | Kaggle Notebook &amp; Dataset Expert | Data Analyst | Python, ML, DL, NLP, LLMs, RAG | B.Tech CSE (AI) @ VIT Pune</p>
+<p><strong>● Building and sharing work in public</strong></p>
+<p><sub>Based in Maharashtra, India</sub></p>
+<p><a href="https://github.com/subodh-sys">GitHub</a></p>
+</td>
+<td width="36%" valign="middle" align="center">
+<img src="https://avatars.githubusercontent.com/u/120254656?u=4baafe3c6d4fae3afaf716a2dfa699b07132d8d8&amp;v=4" width="180" alt="Subodh Deogade GitHub avatar" />
+</td>
+</tr>
+</table>
+</div>
 
-## 🌐 Socials:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/subodh-deogade-b3025b264/) [![Kaggle](https://img.shields.io/badge/Kaggle-20BEFF?logo=kaggle&logoColor=white)](https://www.kaggle.com/sometimessubodh) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:subodh.deogade18@gmail.com) 
+<h2>What teams can evaluate quickly</h2>
 
-# 💻 Tech Stack:
-![Chart.js](https://img.shields.io/badge/chart.js-F5788D.svg?style=for-the-badge&logo=chart.js&logoColor=white) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Keras](https://img.shields.io/badge/Keras-%23D00000.svg?style=for-the-badge&logo=Keras&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![Plotly](https://img.shields.io/badge/Plotly-%233F4F75.svg?style=for-the-badge&logo=plotly&logoColor=white) ![PyTorch](https://img.shields.io/badge/PyTorch-%23EE4C2C.svg?style=for-the-badge&logo=PyTorch&logoColor=white) ![scikit-learn](https://img.shields.io/badge/scikit--learn-%23F7931E.svg?style=for-the-badge&logo=scikit-learn&logoColor=white) ![Scipy](https://img.shields.io/badge/SciPy-%230C55A5.svg?style=for-the-badge&logo=scipy&logoColor=%white) ![TensorFlow](https://img.shields.io/badge/TensorFlow-%23FF6F00.svg?style=for-the-badge&logo=TensorFlow&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![Jira](https://img.shields.io/badge/jira-%230A0FFF.svg?style=for-the-badge&logo=jira&logoColor=white) ![Power Bi](https://img.shields.io/badge/power_bi-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.shion.dev/api?username=SUBODH-sys&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
-![](https://streak-stats.demolab.com/?user=SUBODH-sys&theme=dark&hide_border=false)<br/>
-![](https://github-readme-stats.shion.dev/api/top-langs/?username=SUBODH-sys&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Public proof</h3><p>21 repositories · 7 stars</p></td>
+<td width="33%" valign="top"><h3>Momentum</h3><p>92 contributions · 17 active days</p></td>
+</tr>
+</table>
 
-### ✍️ Random Dev Quote
-![](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
+<p><sub>Data Science | AI/ML Engineer | Kaggle Notebook &amp; Dataset Expert | Data Analyst | Python, ML, DL, NLP, LLMs, RAG | B.Tech CSE (AI) @ VIT Pune</sub></p>
 
----
-[![](https://komarev.com/ghpvc/?username=SUBODH-sys&icon=0&color=0)](https://visitcount.itsvg.in)
+<h2>Proof at a glance</h2>
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+<table width="100%">
+<tr>
+<td width="25%" align="center"><strong>21</strong><br /><sub>Repositories</sub></td>
+<td width="25%" align="center"><strong>7</strong><br /><sub>Stars</sub></td>
+<td width="25%" align="center"><strong>92</strong><br /><sub>Contributions</sub></td>
+<td width="25%" align="center"><strong>33</strong><br /><sub>Followers</sub></td>
+</tr>
+</table>
+
+<p align="center">
+<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=subodh-sys"><picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-stats-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stats?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Subodh Deogade GitHub proof metrics" />
+</picture></a>
+</p>
+
+<h2>Selected work</h2>
+
+<table width="100%">
+<tr>
+<td width="58%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&repos=subodh-sys%2FVideoStyleTransfer%2Csubodh-sys%2FSolar_AQI_Analysis%2Csubodh-sys%2FThalassemia-Awareness-prediction%2Csubodh-sys%2FMindLit&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&repos=subodh-sys%2FVideoStyleTransfer%2Csubodh-sys%2FSolar_AQI_Analysis%2Csubodh-sys%2FThalassemia-Awareness-prediction%2Csubodh-sys%2FMindLit&v=recruiter-projects-1&mode=dark" width="100%" alt="Subodh Deogade selected projects" />
+</picture>
+</td>
+<td width="42%" valign="top">
+<h3><a href="https://github.com/SUBODH-sys/VideoStyleTransfer">VideoStyleTransfer</a></h3>
+<p>A selected public project.</p>
+<p><sub>Jupyter Notebook · ⭐ 0 · 🍴 0</sub></p>
+<p><a href="https://github.com/SUBODH-sys/VideoStyleTransfer">Read the repository →</a></p>
+</td>
+</tr>
+</table>
+
+<table width="100%">
+<tr>
+<td width="33%" valign="top"><h3><a href="https://github.com/SUBODH-sys/Solar_AQI_Analysis">Solar_AQI_Analysis</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/SUBODH-sys/Thalassemia-Awareness-prediction">Thalassemia-Awareness-prediction</a></h3><p>A selected public project.</p><p><sub>Jupyter Notebook · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/SUBODH-sys/MindLit">MindLit</a></h3><p>MindLit is a Retrieval-Augmented Generation (RAG) chatbot that answers mental-health education questions using a curated Q&amp;A corpus (largely sourced f</p><p><sub>Jupyter Notebook · ⭐ 3</sub></p></td>
+</tr>
+</table>
+
+<h2>Technical toolkit</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stack?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-stack-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/stack?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-stack-1&mode=dark" width="100%" alt="Subodh Deogade technology stack" />
+</picture>
+</p>
+
+<table width="100%">
+<tr>
+<td width="20%" align="center"><strong>Jupyter Notebook</strong><br /><sub>96% of public code</sub></td>
+<td width="20%" align="center"><strong>Python</strong><br /><sub>3% of public code</sub></td>
+<td width="20%" align="center"><strong>HTML</strong><br /><sub>1% of public code</sub></td>
+<td width="20%" align="center"><strong>CSS</strong><br /><sub>0% of public code</sub></td>
+<td width="20%" align="center"><strong>JavaScript</strong><br /><sub>0% of public code</sub></td>
+</tr>
+</table>
+
+<h2>Consistency signal</h2>
+
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/heatmap?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-heatmap-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/heatmap?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-heatmap-1&mode=dark" width="100%" alt="Subodh Deogade contribution activity" />
+</picture>
+</p>
+
+<hr />
+
+<table width="100%">
+<tr>
+<td width="62%" valign="middle"><h2>Let’s talk about the next build</h2><p>Open to thoughtful teams, ambitious products, and useful engineering work.</p></td>
+<td width="38%" valign="middle" align="right"><a href="https://github.com/subodh-sys">GitHub</a></td>
+</tr>
+</table>
+
+<p align="center"><sub>Subodh Deogade · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=subodh-sys">GitSkins</a></sub></p>
