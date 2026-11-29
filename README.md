@@ -22,7 +22,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Frontend or full-stack engineer · Jupyter Notebook · Python · HTML</p></td>
+<td width="33%" valign="top"><h3>Role fit</h3><p>Data Science or GenAI Engineer · Jupyter Notebook · Python · HTML</p></td>
 <td width="33%" valign="top"><h3>Public proof</h3><p>21 repositories · 7 stars</p></td>
 <td width="33%" valign="top"><h3>Momentum</h3><p>92 contributions · 17 active days</p></td>
 </tr>
@@ -112,4 +112,4 @@
 </tr>
 </table>
 
-<p align="center"><sub>Subodh Deogade · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=subodh-sys">GitSkins</a></sub></p>
+<!-- <p align="center"><sub>Subodh Deogade · recruiter-ready profile generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=subodh-sys">GitSkins</a></sub></p> -->
