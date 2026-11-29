@@ -5,7 +5,7 @@
 <td width="64%" valign="middle">
 <p><sub>RECRUITER SIGNAL BRIEF · subodh-sys</sub></p>
 <h1>Subodh Deogade</h1>
-<h2>Frontend or full-stack engineer</h2>
+<h2>Data Science or GenAI Engineer</h2>
 <p>Data Science | AI/ML Engineer | Kaggle Notebook &amp; Dataset Expert | Data Analyst | Python, ML, DL, NLP, LLMs, RAG | B.Tech CSE (AI) @ VIT Pune</p>
 <p><strong>● Building and sharing work in public</strong></p>
 <p><sub>Based in Maharashtra, India</sub></p>
