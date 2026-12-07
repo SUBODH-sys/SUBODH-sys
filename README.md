@@ -27,29 +27,6 @@
 
 [![GitScore for SUBODH-sys](https://gitscore.live/api/badge/SUBODH-sys)](https://gitscore.live/SUBODH-sys)
 
-<h2>What teams can evaluate quickly</h2>
-
-<table width="100%">
-<tr>
-<td width="33%" valign="top"><h3>Role fit</h3><p>Data Science or GenAI Engineer · Jupyter Notebook · Python · SQL · LLMs &amp; RAG</p></td>
-<td width="33%" valign="top"><h3>Public proof</h3><p>21 repositories · Kaggle Notebooks &amp; Datasets Expert</p></td>
-<td width="33%" valign="top"><h3>Momentum</h3><p>92 contributions · 17 active days</p></td>
-</tr>
-</table>
-
-<p><sub>Data Science | AI/ML Engineer | Kaggle Notebook &amp; Dataset Expert | Data Analyst | Python, ML, DL, NLP, LLMs, RAG | B.Tech CSE (AI) @ VIT Pune</sub></p>
-
-<h2>Proof at a glance</h2>
-
-<table width="100%">
-<tr>
-<td width="25%" align="center"><strong>21</strong><br /><sub>Repositories</sub></td>
-<td width="25%" align="center"><strong>7</strong><br /><sub>Stars</sub></td>
-<td width="25%" align="center"><strong>92</strong><br /><sub>Contributions</sub></td>
-<td width="25%" align="center"><strong>33</strong><br /><sub>Followers</sub></td>
-</tr>
-</table>
-
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=subodh-sys"><picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&v=recruiter-stats-1&mode=light" />
