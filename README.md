@@ -18,6 +18,15 @@
 </table>
 </div>
 
+<a href="https://gitscore.live/SUBODH-sys">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/SUBODH-sys?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/SUBODH-sys?style=card" alt="GitScore for SUBODH-sys" />
+  </picture>
+</a>
+
+[![GitScore for SUBODH-sys](https://gitscore.live/api/badge/SUBODH-sys)](https://gitscore.live/SUBODH-sys)
+
 <h2>What teams can evaluate quickly</h2>
 
 <table width="100%">
