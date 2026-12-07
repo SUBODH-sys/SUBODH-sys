@@ -36,6 +36,13 @@
 
 <h2>Selected work</h2>
 
+<p align="center">
+<picture>
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&repos=subodh-sys%2F100-Days-MLOps%2Csubodh-sys%2FLammaIndex_Finance_SQL_RAG%2Csubodh-sys%2FMindLit&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=subodh-sys&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F120254656%3Fu%3D4baafe3c6d4fae3afaf716a2dfa699b07132d8d8%26v%3D4&repos=subodh-sys%2F100-Days-MLOps%2Csubodh-sys%2FLammaIndex_Finance_SQL_RAG%2Csubodh-sys%2FMindLit&v=recruiter-projects-1&mode=dark" width="100%" alt="Subodh Deogade selected projects" />
+</picture>
+</p>
+
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
