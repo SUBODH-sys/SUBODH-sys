@@ -46,9 +46,9 @@
 <table width="100%">
 <tr>
 <td width="33%" valign="top">
-<h3><a href="https://github.com/SUBODH-sys/100-Days-MLOps">100-Days-MLOps</a></h3>
-<p>Hands-on MLOps, Python, and LLM engineering workflows documented step by step.</p>
-<p><a href="https://github.com/SUBODH-sys/100-Days-MLOps">View repository →</a></p>
+<h3><a href="https://github.com/SUBODH-sys/kodekloud-ai-level1-llm-projects">KodeKloud AI Level 1</a></h3>
+<p>Hands-on solutions for the AI (Level 1) topic on the KodeKloud Engineer platform. </p>
+<p><a href="https://github.com/SUBODH-sys/kodekloud-ai-level1-llm-projects">View repository →</a></p>
 </td>
 <td width="33%" valign="top">
 <h3><a href="https://github.com/SUBODH-sys/LammaIndex_Finance_SQL_RAG">LammaIndex_Finance_SQL_RAG</a></h3>
