@@ -16,16 +16,37 @@
 </td>
 </tr>
 </table>
-</div>
 
+<table width="100%">
+<tr>
+<td width="50%" align="center" valign="top">
 <a href="https://gitscore.live/SUBODH-sys">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/SUBODH-sys?style=card&theme=dark" />
     <img src="https://gitscore.live/api/badge/SUBODH-sys?style=card" alt="GitScore for SUBODH-sys" />
   </picture>
 </a>
+<br /><br />
+<a href="https://gitscore.live/SUBODH-sys">
+  <img src="https://gitscore.live/api/badge/SUBODH-sys" alt="GitScore for SUBODH-sys" />
+</a>
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://gitscore.live/repo-analyzer/SUBODH-sys/MindLit">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://gitscore.live/api/badge/repo/SUBODH-sys/MindLit?style=card&theme=dark" />
+    <img src="https://gitscore.live/api/badge/repo/SUBODH-sys/MindLit?style=card" alt="GitScore Repo Score for SUBODH-sys/MindLit" />
+  </picture>
+</a>
+<br /><br />
+<a href="https://gitscore.live/repo-analyzer/SUBODH-sys/MindLit">
+  <img src="https://gitscore.live/api/badge/repo/SUBODH-sys/MindLit" alt="GitScore Repo Score for SUBODH-sys/MindLit" />
+</a>
+</td>
+</tr>
+</table>
 
-[![GitScore for SUBODH-sys](https://gitscore.live/api/badge/SUBODH-sys)](https://gitscore.live/SUBODH-sys)
+</div>
 
 <p align="center">
 <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=subodh-sys"><picture>
